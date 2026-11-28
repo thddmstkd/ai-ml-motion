@@ -1,0 +1,14 @@
+# 원본 영상은 올리지 않음 (키포인트만)
+data/raw_videos/
+# 과제 2(MNIST) 관련
+data/MNIST/
+data/my_digits/
+data/output/
+results_mnist/
+scripts/assignment2_mnist.py
+# 기타
+__pycache__/
+*.pyc
+.vscode/
+cleanup_log.txt
+README_assignment3.md

@@ -1,0 +1,11 @@
+# python 3.10 (conda: conda env create -f environment.yml 후 pip install -r requirements.txt)
+numpy<2
+scipy
+pandas
+matplotlib
+mediapipe==0.10.21
+opencv-contrib-python<4.11
+pytubefix==10.2.1
+protobuf==4.25.3
+tqdm
+viser
